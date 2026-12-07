@@ -69,6 +69,11 @@ A multilingual application that identifies songs from remembered, spoken, or inc
 
 [View live website](https://lyricit.indie-hack.com)
 
+## Video Demos
+
+- [Watch the trimmed Loom walkthrough](https://github.com/antoinemawad/portfolio-videos/blob/main/loom_trimmed.mp4)
+- [Watch the second Loom walkthrough](https://github.com/antoinemawad/portfolio-videos/blob/main/loom_second.mp4)
+
 ## Technical Focus
 
 - AI agents and LLM workflows
