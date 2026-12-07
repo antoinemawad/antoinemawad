@@ -24,7 +24,7 @@ Built an AI-powered lead intake automation that collects customer information an
 
 The system automates lead processing, CRM workflows, and the delivery of personalized assessments through WhatsApp and email, while providing the clinic with proposed treatment plans.
 
-[Watch the AgeCode overview](https://github.com/antoinemawad/portfolio-videos/blob/main/agecode-overview.mp4) · [Watch the lead intake workflow demo](https://github.com/antoinemawad/portfolio-videos/blob/main/agecode-lead-intake-demo.mp4)
+[Watch the AgeCode overview](https://antoinemawad.github.io/portfolio-videos/#agecode-overview) · [Watch the lead intake workflow demo](https://antoinemawad.github.io/portfolio-videos/#agecode-lead-intake-demo)
 
 ### Medical Operations & Reporting Automation
 
