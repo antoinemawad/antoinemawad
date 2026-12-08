@@ -1,6 +1,6 @@
 # Antoine Mouawad
 
-AI Product Builder and Automation Engineer building practical AI tools, data workflows, integrations, and internal business systems.
+AI & Automation Engineer | Python, APIs, Data Workflows, AI Agents
 
 I focus on turning fragmented operational processes into reliable software using Python, APIs, automation platforms, databases, and AI-assisted development.
 
